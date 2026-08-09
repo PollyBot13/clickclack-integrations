@@ -1,0 +1,17 @@
+{
+  "name": "@clickclack/integrations",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "tsc6 -p tsconfig.json",
+    "check": "pnpm test && pnpm typecheck",
+    "test": "node --experimental-strip-types --test test/**/*.test.ts",
+    "typecheck": "tsc6 --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/node": "26.1.1",
+    "typescript": "npm:@typescript/typescript6@6.0.2"
+  }
+}
