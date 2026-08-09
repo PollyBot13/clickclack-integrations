@@ -3,9 +3,14 @@
 Companion service for external ClickClack integrations. GitHub pull-request
 workrooms are the first provider slice.
 
-This repository is currently a local implementation checkout because the
-agreed `openclaw/clickclack-integrations` repository has not yet been created.
-It is not a temporary public fork and contains no credentials or live payloads.
+> [!IMPORTANT]
+> This is a temporary public review repository under `PollyBot13`, not the
+> official OpenClaw implementation home. The agreed destination is
+> `openclaw/clickclack-integrations`, which has not yet been created. Review and
+> discussion are welcome here; merge and production activation remain blocked
+> on the official repository and the unresolved channel-authority decision.
+
+The repository contains no credentials or live provider payloads.
 
 ## PR A scope
 
